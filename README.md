@@ -17,14 +17,14 @@ hi, i'm akita 🐕 i build onchain stuff for creators. ai agents do most of the 
 
 ## now: 4626
 
-<p>
-  <a href="https://4626.fun"><img alt="4626.fun landing page: Creator Vaults. Owned Together." src="assets/4626-site.png" width="49%"></a>
-  <a href="https://docs.4626.fun"><img alt="4626 docs: Creator vaults on Base" src="assets/4626-docs.png" width="49%"></a>
+<p align="center">
+  <a href="https://4626.fun"><img alt="4626.fun homepage with the blue flame above the waitlist link" src="assets/4626-site.png" width="390"></a>
+  <a href="https://docs.4626.fun"><img alt="4626 Docs showing the creator vault lifecycle and how the buy fee is split" src="assets/4626-docs.png" width="390"></a>
 </p>
 
 **[4626](https://4626.fun)** gives every creator their own [ERC-4626](https://eips.ethereum.org/EIPS/eip-4626) vault on Base. a creator puts their coin in, fans buy shares, and every buy pays a 6.9% fee. most of that fee goes into a lottery pot, and every buy is a ticket. fun matters.
 
-it's in private beta. the [simulator](https://4626.fun) and [docs](https://docs.4626.fun) are public.
+it's in private beta. the [simulator](https://4626.fun/sim) and [docs](https://docs.4626.fun) are public.
 
 <details>
 <summary><b>how i got here</b></summary>
@@ -49,7 +49,7 @@ i spent a while on **omnidragon**, a swap-to-win lottery across chains. then i n
 | [**4626fun/monorepo**](https://github.com/4626fun/monorepo) | the public side of 4626: contracts, frontend, indexer and docs. |
 | [**creator-vaults-audit**](https://github.com/4626fun/creator-vaults-audit) | a pinned source snapshot with tests anyone can rerun, made for independent security review. |
 | [**convergence-chainlink-hackathon**](https://github.com/4626fun/convergence-chainlink-hackathon) | my Chainlink hackathon entry: Chainlink CRE workflows that check 4626 payout wiring, with a 2-minute judge quickstart. |
-| [**4626-Brand-Kit**](https://github.com/wenakita/4626-Brand-Kit) | logos, colors and social images for 4626 (from before the new flame logo). |
+| [**4626 flame logo**](https://4626.fun/assets/logo-mark.svg) | the blue flame used on 4626.fun. the [original brand kit](https://github.com/wenakita/4626-Brand-Kit) has the earlier artwork. |
 
 ---
 
